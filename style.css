@@ -4,7 +4,7 @@
 .dino-button img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px #0007)}
 .dino-button span{display:block;color:#e4c09a;font:italic 16px Georgia;letter-spacing:1px}
 .dino-button.opened{animation:none}
-.dino-button.opened img{transform:scale(.88) rotate(-5deg);transition:transform .5s}
+.dino-button.opened img{transform:none;transition:none}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(prefers-reduced-motion:reduce){.dino-button{animation:none}}
 
@@ -95,3 +95,8 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}body{overflow-x:hidden}main
 
 /* Laatste pagina */
 .final-love{background:radial-gradient(ellipse at 50% 40%,#28564e,#101e32 65%,#0b1628);color:#f2eee3}.final-main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:40px;padding-bottom:30px}.final-main h1{font-size:clamp(38px,9vw,70px);margin:0;color:#f2eee3}.final-main h2{font-size:clamp(23px,6vw,36px);color:#c1d3b5;margin:12px 0;font-weight:400}.big-heart{font-family:Georgia,serif;font-size:clamp(150px,48vw,300px);line-height:1.15;color:#c5d6b7;text-shadow:0 0 35px #a8c6ae55;animation:final-beat 2.4s ease-in-out infinite;user-select:none}.final-main nav{width:100%;margin-top:55px}.final-main nav a{color:#c1d3b5;font-size:13px}@keyframes final-beat{0%,100%{transform:scale(1)}15%{transform:scale(1.08)}30%{transform:scale(1)}45%{transform:scale(1.04)}}@media(prefers-reduced-motion:reduce){.big-heart{animation:none}}
+
+/* Dino blijft groot en scherp zichtbaar na aanraken */
+.dino-button{width:min(88vw,420px)}
+.dino-button img{image-rendering:auto;filter:drop-shadow(0 10px 12px #0005)}
+.dino-button.opened img{transform:none;filter:drop-shadow(0 10px 12px #0005)}
