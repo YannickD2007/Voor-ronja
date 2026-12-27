@@ -100,3 +100,13 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}body{overflow-x:hidden}main
 .dino-button{width:min(88vw,420px)}
 .dino-button img{image-rendering:auto;filter:drop-shadow(0 10px 12px #0005)}
 .dino-button.opened img{transform:none;filter:drop-shadow(0 10px 12px #0005)}
+
+.dino-button img,.dino-button.opened img{opacity:1!important;filter:none!important;transform:none!important}
+
+/* Dino: originele foto, volledig zichtbaar */
+.dino-button img{opacity:1!important;mix-blend-mode:normal!important;visibility:visible!important;filter:none!important;display:block!important;transform:none!important}
+
+/* Originele Dino-foto met witte achtergrond, zonder transparantie of uitsnede */
+.dino-button,.dino-button.opened,.dino-button:hover{width:min(100%,480px);max-width:100%;margin:24px auto;background:transparent;border:0;padding:0;animation:none!important;transform:none!important;display:block}
+.dino-button img,.dino-button.opened img,.dino-button:hover img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;opacity:1!important;filter:none!important;mix-blend-mode:normal!important;visibility:visible!important;transform:none!important;border-radius:8px}
+.dino-button span{margin-top:12px}
